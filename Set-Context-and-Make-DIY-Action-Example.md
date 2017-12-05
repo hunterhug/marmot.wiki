@@ -1,6 +1,6 @@
 https://github.com/hunterhug/GoSpider/blob/master/example/lesson/lesson4.go
 
-```
+```go
 package main
 
 import (
