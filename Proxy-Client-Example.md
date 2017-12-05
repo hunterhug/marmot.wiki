@@ -1,6 +1,6 @@
 https://github.com/hunterhug/GoSpider/blob/master/example/lesson/lesson5.go
 
-```
+```go
 /*
 	Proxy Spider
 	You first should own a remote machine, Then in your local tap:
