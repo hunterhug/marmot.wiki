@@ -1,4 +1,4 @@
-https://github.com/hunterhug/GoSpider/blob/master/example/lesson/lesson5.go
+https://github.com/hunterhug/marmot/blob/master/example/lesson/lesson5.go
 
 ```go
 /*
