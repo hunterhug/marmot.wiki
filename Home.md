@@ -1,4 +1,4 @@
-Welcome to the GoSpider wiki!
+Welcome to the Marmot wiki!
 
 You can see `example/lesson` to learn how to use.
 
